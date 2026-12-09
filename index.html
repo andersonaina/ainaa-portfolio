@@ -4,6 +4,66 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Aina Anderson — IT Support / SysAdmin</title>
+    <meta
+      name="description"
+      content="Aina Anderson, IT Support & SysAdmin à Antananarivo, Madagascar. Windows / Linux, Active Directory, réseaux, virtualisation VMware et Microsoft 365 (EntraID, Intune)."
+    />
+    <link rel="canonical" href="https://www.ainaa.space/" />
+    <meta name="theme-color" content="#7c5cff" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <!-- Aperçu de partage (LinkedIn, WhatsApp, Facebook, X) -->
+    <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content="Aina Anderson" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:url" content="https://www.ainaa.space/" />
+    <meta property="og:title" content="Aina Anderson — IT Support / SysAdmin" />
+    <meta
+      property="og:description"
+      content="Je garde les infrastructures en ligne, disponibles et sécurisées. Windows / Linux, Active Directory, réseaux, virtualisation et Microsoft 365."
+    />
+    <meta property="og:image" content="https://www.ainaa.space/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Aina Anderson — IT Support et SysAdmin à Antananarivo"
+    />
+    <meta property="profile:first_name" content="Aina" />
+    <meta property="profile:last_name" content="Anderson" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Données structurées pour Google -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Aina Anderson",
+        "jobTitle": "Consultant Responsable Exploitation — IT Support & SysAdmin",
+        "url": "https://www.ainaa.space/",
+        "image": "https://www.ainaa.space/og-image.png",
+        "email": "mailto:aina.anderson@ainaa.space",
+        "worksFor": { "@type": "Organization", "name": "Harvel-System" },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Antananarivo",
+          "addressCountry": "MG"
+        },
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "ESMIA Mahamasina" },
+        "knowsAbout": [
+          "Administration système Windows et Linux",
+          "Active Directory",
+          "Réseaux LAN/WAN, VLAN, VPN",
+          "VMware ESXi",
+          "Microsoft 365",
+          "Microsoft Entra ID",
+          "Microsoft Intune",
+          "Veeam Backup & Replication"
+        ],
+        "sameAs": ["https://github.com/andersonaina"]
+      }
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link
       href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=DM+Mono:wght@400;500&display=swap"
@@ -360,6 +420,32 @@
         padding: 5px 11px;
         border-radius: 100px;
         font-size: 12.5px;
+      }
+      .me .socials {
+        display: flex;
+        gap: 8px;
+        margin-top: 14px;
+      }
+      .me .socials a {
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+        background: #fff;
+        color: var(--ink);
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 13.5px;
+        padding: 7px 13px;
+        border-radius: 100px;
+        transition: transform 0.2s;
+      }
+      .me .socials a:hover {
+        transform: translateY(-2px);
+      }
+      .me .socials svg {
+        width: 16px;
+        height: 16px;
+        fill: currentColor;
       }
 
       /* stat tiles */
@@ -751,6 +837,19 @@
               <span>Responsable Exploitation</span><span>SysAdmin</span
               ><span>IT Support</span>
             </div>
+            <div class="socials">
+              <a
+                href="https://github.com/andersonaina"
+                target="_blank"
+                rel="noopener"
+                aria-label="Profil GitHub de Aina Anderson"
+                ><svg viewBox="0 0 16 16" aria-hidden="true">
+                  <path
+                    d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"
+                  /></svg
+                >GitHub</a
+              >
+            </div>
           </div>
         </div>
 
@@ -1028,24 +1127,17 @@
         <div class="tile ref c-4 reveal">
           <h4>Rado Razafinimanana</h4>
           <div class="role">Coordonateur SI — Groupe SODIAT</div>
-          <a href="tel:+261383356300">+261 38 33 563 00</a>
-          <a href="mailto:coodonateur.si@sodiat.mg">coodonateur.si@sodiat.mg</a>
+          <a href="#contact">Coordonnées sur demande →</a>
         </div>
         <div class="tile ref c-4 reveal">
           <h4>Sitraka Andrianariveloarinosy</h4>
           <div class="role">Responsable Informatique — Groupe SODIAT</div>
-          <a href="tel:+261340241013">+261 34 02 410 13</a>
-          <a href="mailto:responsable.informatique@sodiat.mg"
-            >responsable.informatique@sodiat.mg</a
-          >
+          <a href="#contact">Coordonnées sur demande →</a>
         </div>
         <div class="tile ref c-4 reveal">
           <h4>Fabrice Razafindraibe</h4>
           <div class="role">Chef de projet — AfricaRice & SMA</div>
-          <a href="tel:+261349652012">+261 34 96 520 12</a>
-          <a href="mailto:fabricerazafindraibe@gmail.com"
-            >fabricerazafindraibe@gmail.com</a
-          >
+          <a href="#contact">Coordonnées sur demande →</a>
         </div>
 
         <!-- CONTACT -->
@@ -1068,6 +1160,13 @@
             >
             <a href="https://www.ainaa.space/" class="btn btn-light"
               >🌐 ainaa.space</a
+            >
+            <a
+              href="https://github.com/andersonaina"
+              class="btn btn-light"
+              target="_blank"
+              rel="noopener"
+              >GitHub ↗</a
             >
           </div>
         </div>
